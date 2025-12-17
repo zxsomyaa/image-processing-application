@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+
+    <!-- Load p5.js and related libraries -->
+    <script src="./libraries/p5.min.js"></script>
+    <script src="./libraries/p5.dom.js"></script>
+    <script src="./libraries/objectdetect.js"></script>
+    <script src="./libraries/objectdetect.frontalface.js"></script>
+    <script src="./libraries/ml5.min.js"></script>
+
+    <!-- Main game scripts -->
+    <script src="smilegame.js"></script> <!-- Main game control -->
+    <script src="dodgegame.js"></script> <!-- DodgeGame Game -->
+    <script src="gameSwitcher.js"></script> <!-- Game mode switcher logic -->
+    
+    <!-- Game logic -->
+    <script src="sketch.js"></script>     <!-- Your sketch that handles p5.js drawing -->
+</head>
+
+<body>
+    <!-- Game canvas -->
+    <div id="gameCanvas"></div>
+
+    <!-- Button to toggle between game modes -->
+  <div id="buttonContainer" style="margin-down: 20px; text-align: center;"></div>
+</body>
+
+</html>
